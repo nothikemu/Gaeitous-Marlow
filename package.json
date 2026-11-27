@@ -1,0 +1,33 @@
+{
+    "name": "marlow",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Private, single-user, voice-first terminal assistant",
+    "type": "module",
+    "bin": {
+        "marlow": "bin/marlow.js"
+    },
+    "engines": {
+        "node": ">=24.0.0"
+    },
+    "scripts": {
+        "marlow": "node bin/marlow.js",
+        "typecheck": "tsc -p tsconfig.json"
+    },
+    "dependencies": {
+        "@anthropic-ai/claude-agent-sdk": "^0.3.332",
+        "@anthropic-ai/sdk": "^1.14.0",
+        "@composio/core": "^0.32.0",
+        "ink": "^8.0.0",
+        "react": "^19.3.1",
+        "twilio": "^6.3.1",
+        "ws": "^8.23.0",
+        "zod": "^4.6.7"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.11",
+        "@types/react": "^19.3.3",
+        "@types/ws": "^8.18.2",
+        "typescript": "^7.0.2"
+    }
+}

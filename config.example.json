@@ -1,0 +1,81 @@
+{
+  "simulation": true,
+  "assistant": {
+    "name": "Marlow",
+    "style": "calm, direct and warm without being chatty",
+    "responseLength": "short",
+    "notificationTone": "brief and factual",
+    "pronunciation": {}
+  },
+  "voice": {
+    "stt": "auto",
+    "tts": "auto",
+    "voiceId": "",
+    "rate": 0,
+    "speakReplies": false,
+    "openaiSttModel": "whisper-1",
+    "openaiTtsModel": "tts-1",
+    "maxRecordSeconds": 60
+  },
+  "llm": {
+    "provider": "auto",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "maxTokens": 16000,
+    "maxToolSteps": 8,
+    "timeoutSeconds": 120,
+    "historyMessages": 20
+  },
+  "daemon": {
+    "port": 4747
+  },
+  "phone": {
+    "assistantNumber": "",
+    "ownerNumber": "",
+    "allowedRecipients": [],
+    "acceptInboundCalls": false
+  },
+  "live": {
+    "sms": false,
+    "calls": false
+  },
+  "webhooks": {
+    "enabled": false,
+    "host": "127.0.0.1",
+    "port": 4748,
+    "publicBaseUrl": "",
+    "maxCallMinutes": 10
+  },
+  "apps": {
+    "toolkits": [
+      "gmail",
+      "googlecalendar"
+    ],
+    "approveDrafts": true
+  },
+  "jobs": {
+    "model": "claude-opus-5-5",
+    "inputRoots": [],
+    "approvalRules": "workspace_writes",
+    "maxTurns": 30,
+    "maxBudgetUsd": 2,
+    "timeoutMinutes": 20,
+    "concurrency": 1
+  },
+  "approvals": {
+    "expiryMinutes": 10
+  },
+  "notifications": {
+    "proactive": false,
+    "smsJobUpdates": false,
+    "allowProactiveCalls": false,
+    "quietStart": "22:00",
+    "quietEnd": "07:00",
+    "dailySmsCap": 5,
+    "dailyCallCap": 1,
+    "cooldownMinutes": 30,
+    "minSmsUrgency": "normal",
+    "minCallUrgency": "urgent",
+    "mutedTopics": []
+  }
+}

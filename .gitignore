@@ -1,0 +1,11 @@
+node_modules/
+
+# Secrets and local data never belong in the repository.
+.env
+.env.*
+!.env.example
+daemon.json
+*.sqlite
+*.sqlite-*
+*.log
+export-*.json
